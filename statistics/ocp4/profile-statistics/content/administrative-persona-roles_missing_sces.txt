@@ -1,0 +1,2 @@
+xccdf_org.ssgproject.content_rule_rbac_upgrade_admin_core_clusterrole_conforms
+xccdf_org.ssgproject.content_rule_rbac_upgrade_admin_gatekeeper_role_conforms
